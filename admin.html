@@ -511,6 +511,11 @@ body.fb-only .page{max-width:640px}
 .cal-day .ln i{font-size:10px;width:9px;flex:none}
 button.cal-day.off{cursor:pointer}
 
+.sur-foot{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.sur-logo img{width:72px;height:72px;border-radius:14px;object-fit:contain;background:#fff;display:block;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.sur-about{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:50px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:700}
+.sur-about:hover{border-color:var(--bus);color:var(--bus)}
+
 </style>
 </head>
 <body data-title="لوحة التحكم">
@@ -1683,7 +1688,11 @@ const I18N = (() => {
 "حالة كل شخص (متاح / غير متاح)": "Each person's status (available / unavailable)",
 "دليل مشرفي الحافلات": "Bus supervisor directory",
 "دليل الحرّاس": "Guard directory",
-"نموذج الملاحظات والشكاوى": "Feedback & complaints form"
+"نموذج الملاحظات والشكاوى": "Feedback & complaints form",
+"سُور للبرمجيات. جميع الحقوق محفوظة.": "Sur Software. All rights reserved.",
+"حول": "About",
+"شعار سُور للبرمجيات": "Sur Software logo",
+"سُور للبرمجيات": "Sur Software"
 };
   const fill = (s, v) => v ? String(s).replace(/\{(\w+)\}/g, (m, k) => k in v ? v[k] : m) : s;
   // مفتاح بالشكل 'نص|سياق' يُعرض عربياً بالجزء الأول فقط
